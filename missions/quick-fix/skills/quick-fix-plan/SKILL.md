@@ -29,7 +29,7 @@ inputs:
     required: true
   centerSlug:
     type: string
-    description: Center slug; quick-fix uses software-development.
+    description: Center slug; quick-fix uses research-and-development.
     required: true
   complexityConfirmed:
     type: boolean
