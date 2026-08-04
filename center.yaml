@@ -1,6 +1,6 @@
 name: R&D
 description: >-
-  How developers deliver new features from idea to production — planning, implementation,
+  How developers deliver new features from idea to production ΓÇö planning, implementation,
   PR shipping, deploy verification, and plan hygiene. Agents and Mission Control discover
   skills from `missions/<slug>/skills/**/SKILL.md` on disk; this manifest documents the
   center layout for audits and center-maintenance. Keep `skillEntries` in sync when adding skills.
@@ -14,7 +14,7 @@ layout:
 
 docs:
   - path: docs/development-process.md
-    summary: Protocol branch catalogue, planning modes, hosting repo cadence; canonical PR sizing sync contract (§ PR sizing — test cases and kinds of changes). Squad dispatch contract lives in plan-and-deliver/plan.mdc.
+    summary: Protocol branch catalogue, planning modes, hosting repo cadence; canonical PR sizing sync contract (┬º PR sizing ΓÇö test cases and kinds of changes). Squad dispatch contract lives in plan-and-deliver/plan.mdc.
   - path: docs/mission-control-display-metadata-host-spec.md
     summary: Pointer to hosting-repo Mission Control additive display fields, MCP tools, max lengths, and stale-tab recovery (authority in sedea rule 9).
 
@@ -24,7 +24,9 @@ rules:
   - path: rules/30_planning-target-resolution.mdc
   - path: rules/31_dispatch-scope.mdc
   - path: rules/40_maintain-rules.mdc
+  - path: rules/45_skill-authoring-hygiene.mdc
   - path: rules/50_mission-control-display-metadata-discipline.mdc
+  - path: rules/60_github-issue-dispatch-closure.mdc
 
 missions:
   - slug: plan-and-deliver
@@ -36,6 +38,7 @@ missions:
       - missions/plan-and-deliver/skills/author-prd/SKILL.md
       - missions/plan-and-deliver/skills/brainstorm-research/SKILL.md
       - missions/plan-and-deliver/skills/ad-hoc-prd/SKILL.md
+      - missions/plan-and-deliver/skills/capture-release-note/SKILL.md
       - missions/plan-and-deliver/skills/coding-session/SKILL.md
       - missions/plan-and-deliver/skills/create-pr/SKILL.md
       - missions/plan-and-deliver/skills/delivery-phases/SKILL.md
@@ -97,7 +100,7 @@ manifest:
   sync: >-
     After adding or removing any `missions/<slug>/skills/*/SKILL.md`, update this file's
     `skillEntries` for that mission and run the verify script from the hosting repo root
-    (see development-process.md § Center and mission governance).
+    (see development-process.md ┬º Center and mission governance).
 
 governance:
   missionScopedRules: false
@@ -109,8 +112,8 @@ governance:
     summary: >-
       Section 8 ship ledger is automation-only: host sync from spawned ship child
       terminals (coding-session, pre-pr-review) and coding-session re-emits for inline
-      milestones. No manual Ship recap paste path. Missing outputs are mission gaps —
-      see plan.mdc §8 automation completeness.
+      milestones. No manual Ship recap paste path. Missing outputs are mission gaps ΓÇö
+      see plan.mdc ┬º8 automation completeness.
     agentDocs:
       - missions/plan-and-deliver/plan.mdc
       - docs/development-process.md
