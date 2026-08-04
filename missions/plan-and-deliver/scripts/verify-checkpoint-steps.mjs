@@ -7,9 +7,9 @@
  * Step-table contract (designation enum, inventory status): see
  * `.sedea/centers/sedea/docs/pr-step-table-template.md` (PR 1 / #865).
  *
- * Run from hosting repo root or research-and-development center repo root:
+ * Run from hosting repo root or software-development center repo root:
  *
- *   node .sedea/centers/research-and-development/missions/plan-and-deliver/scripts/verify-checkpoint-steps.mjs
+ *   node .sedea/centers/software-development/missions/plan-and-deliver/scripts/verify-checkpoint-steps.mjs
  *   node .../verify-checkpoint-steps.mjs --enforce
  *
  * Exit 0 when warn-only (default) or no violations under --enforce.

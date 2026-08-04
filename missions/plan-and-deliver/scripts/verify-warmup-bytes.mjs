@@ -6,7 +6,7 @@
  * Scope: roles under `missions/plan-and-deliver/skills/` (planning + ship
  * categories in SPAWN_ROLE_CATEGORY) plus SEDEA_NATIVE_BYTE_ROLES.
  *
- * Run from hosting repo root or research-and-development center repo root:
+ * Run from hosting repo root or software-development center repo root:
  *
  *   node missions/plan-and-deliver/scripts/verify-warmup-bytes.mjs --table
  *   node .../verify-warmup-bytes.mjs --table --hosting-root /path/to/hosting
@@ -46,7 +46,7 @@ import {
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const CENTER_ROOT = path.resolve(__dirname, '../../..');
 const SEDEA_RULES_DIR = '.sedea/centers/sedea/rules';
-const SD_BOOTSTRAP_RULE = '.sedea/centers/research-and-development/rules/bootstrap.mdc';
+const SD_BOOTSTRAP_RULE = '.sedea/centers/software-development/rules/bootstrap.mdc';
 
 const PLAN_AND_DELIVER_PREFIX = 'missions/plan-and-deliver/skills/';
 
