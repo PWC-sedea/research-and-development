@@ -7,7 +7,7 @@ alwaysApply: false
 
 # Skill authoring hygiene — warm-up byte budget
 
-**On-demand rule.** Read when authoring or reviewing **`missions/*/skills/*/SKILL.md`** under the software-development center — especially spawn skills subject to the **384 KiB** host spawn cap (`.sedea/centers/sedea/rules/4_mission.mdc` § *Spawned execution*).
+**On-demand rule.** Read when authoring or reviewing **`missions/*/skills/*/SKILL.md`** under the research-and-development center — especially spawn skills subject to the **384 KiB** host spawn cap (`.sedea/centers/sedea/rules/4_mission.mdc` § *Spawned execution*).
 
 ## Skill prose size gate (binding — PRD D2)
 
