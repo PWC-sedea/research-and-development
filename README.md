@@ -1,6 +1,6 @@
-# Research & Development — Sedea Governance Center
+# Software Development — Sedea Governance Center
 
-This repository is a **Sedea Governance Center** for **Sedea-governed hosting repos**. It defines how agents and developers plan, implement, ship, and verify software under **Sedea Governance** — the rules, missions, and skills pinned from `.sedea/centers/research-and-development/` in hosting workspaces.
+This repository is a **Sedea Governance Center** for **Sedea-governed hosting repos**. It defines how agents and developers plan, implement, ship, and verify software under **Sedea Governance** — the rules, missions, and skills pinned from `.sedea/centers/software-development/` in hosting workspaces.
 
 ## Purpose
 
@@ -8,12 +8,12 @@ Govern end-to-end delivery from idea to production using a **depth-first iterati
 
 ## Upstream lineage
 
-This fork tracks upstream **Software Development** (`sedea-centers/software-development`) on `upstream-main` and integrates into local `main` as **research-and-development**.
+This fork tracks upstream **Software Development** (`sedea-centers/software-development`) on `upstream-main` and integrates into local `main` as **software-development**.
 
 | Remote | URL |
 |--------|-----|
 | **Upstream parent** | `https://github.com/sedea-centers/software-development` |
-| **This fork** | `https://github.com/PWC-sedea/research-and-development` |
+| **This fork** | `https://github.com/PWC-sedea/software-development` |
 
 ## Missions
 
