@@ -1,5 +1,163 @@
 lastSyncedUpstreamSha: "42052857e355f0cbabd63d3f4cb538b05beee4f1"
-entries: []
+entries:
+  - commitSha: "926b1426e5d8636123736d250596a5a4fc32fb93"
+    capturedAt: "2026-07-14T14:57:20Z"
+    summary: "Merge pull request #2 from PWC-sedea/improve/research-and-development-upstream-merge"
+    paths: []
+  - commitSha: "869ae75caf6dece5c88c9a262fd993db833c609f"
+    capturedAt: "2026-08-04T15:33:11Z"
+    summary: "Capture downstream change log before upstream sync."
+    paths:
+      - downstream-change-log.yaml
+  - commitSha: "3e23e9ad1cef407edf555ac4c0ba77b986415312"
+    capturedAt: "2026-08-04T15:41:25Z"
+    summary: "Merge upstream-main (42052857) into main — smart center upstream sync"
+    paths: []
+  - commitSha: "69d95c9a61030fae06c693ba60c95282ddcd869c"
+    capturedAt: "2026-08-04T15:44:09Z"
+    summary: "Adapt upstream merge for research-and-development fork identity."
+    paths:
+      - README.md
+      - center.yaml
+      - docs/checkpoint-skill-calibration.md
+      - docs/development-process.md
+      - docs/mission-control-display-metadata-host-spec.md
+      - docs/planning-mode-templates.md
+      - missions/debug-and-fix/plan.mdc
+      - missions/debug-and-fix/skills/debug-and-fix/SKILL.md
+      - missions/plan-and-deliver/docs/coding-session-ship-chain.md
+      - missions/plan-and-deliver/docs/spawn-ship-contracts.md
+      - missions/plan-and-deliver/plan.mdc
+      - missions/plan-and-deliver/scripts/fix-skill-frontmatter.mjs
+      - missions/plan-and-deliver/scripts/plan-ws-completeness.mjs
+      - missions/plan-and-deliver/scripts/post-merge-ship-mechanics.mjs
+      - missions/plan-and-deliver/scripts/verify-center-governance-integration.test.mjs
+      - missions/plan-and-deliver/scripts/verify-checkpoint-steps.mjs
+      - missions/plan-and-deliver/scripts/verify-designation.mjs
+      - missions/plan-and-deliver/scripts/verify-lane-warmup-parity.mjs
+      - missions/plan-and-deliver/scripts/verify-no-legacy-wire-tokens.mjs
+      - missions/plan-and-deliver/scripts/verify-no-mc-phased-response-v1.mjs
+      - missions/plan-and-deliver/scripts/verify-opt-in-skill-mcp.mjs
+      - missions/plan-and-deliver/scripts/verify-pr-review-parity.test.mjs
+      - missions/plan-and-deliver/scripts/verify-prd-acceptance-checklist.test.mjs
+      - missions/plan-and-deliver/scripts/verify-rules-mcp-only.mjs
+      - missions/plan-and-deliver/scripts/verify-skill-manifest.mjs
+      - missions/plan-and-deliver/scripts/verify-submodule-ship-attestation.mjs
+      - missions/plan-and-deliver/scripts/verify-warmup-bytes.mjs
+      - missions/plan-and-deliver/skills/README.md
+      - missions/plan-and-deliver/skills/ad-hoc-prd/SKILL.md
+      - missions/plan-and-deliver/skills/author-prd/SKILL.md
+      - missions/plan-and-deliver/skills/brainstorm-research/SKILL.md
+      - missions/plan-and-deliver/skills/capture-release-note/SKILL.md
+      - missions/plan-and-deliver/skills/coding-session/SKILL.md
+      - missions/plan-and-deliver/skills/create-pr/SKILL.md
+      - missions/plan-and-deliver/skills/delivery-phases/SKILL.md
+      - missions/plan-and-deliver/skills/deploy-walk/SKILL.md
+      - missions/plan-and-deliver/skills/hosting-repo-rules/SKILL.md
+      - missions/plan-and-deliver/skills/master-planner/SKILL.md
+      - missions/plan-and-deliver/skills/new-plan/SKILL.md
+      - missions/plan-and-deliver/skills/phase-planner/SKILL.md
+      - missions/plan-and-deliver/skills/plan-reconcile/SKILL.md
+      - missions/plan-and-deliver/skills/pr-breakdown/SKILL.md
+      - missions/plan-and-deliver/skills/pr-plan/SKILL.md
+      - missions/plan-and-deliver/skills/pr-review/SKILL.md
+      - missions/plan-and-deliver/skills/pre-pr-review/SKILL.md
+      - missions/plan-and-deliver/skills/worktree-bootstrap/SKILL.md
+      - missions/quick-fix/plan.mdc
+      - missions/quick-fix/skills/quick-fix-plan/SKILL.md
+      - missions/single-phase/plan.mdc
+      - rules/10_plan-naming-convention.mdc
+      - rules/20_efficient-pr-shipping.mdc
+      - rules/30_planning-target-resolution.mdc
+      - rules/31_dispatch-scope.mdc
+      - rules/40_maintain-rules.mdc
+      - rules/45_skill-authoring-hygiene.mdc
+      - rules/50_mission-control-display-metadata-discipline.mdc
+      - rules/bootstrap.mdc
+  - commitSha: "82c11ba5f3463fc426934241c3696ab5566ac6ca"
+    capturedAt: "2026-08-04T15:44:31Z"
+    summary: "Fix center.yaml UTF-8 and research-and-development script slug constant."
+    paths:
+      - center.yaml
+      - missions/plan-and-deliver/scripts/resolve-governance-root.mjs
+      - missions/quick-fix/skills/quick-fix-plan/SKILL.md
+  - commitSha: "08390221dc39eff3f4005523cc02e7d1e1993113"
+    capturedAt: "2026-08-04T15:53:30Z"
+    summary: "Merge pull request #3 from PWC-sedea/improve/research-and-development-upstream-merge-sync"
+    paths: []
+  - commitSha: "0febf6575cd24d45c10f9d7c67778314d9404f5b"
+    capturedAt: "2026-08-04T15:54:03Z"
+    summary: "chore: record lastSyncedUpstreamSha after center PR #3 merge"
+    paths:
+      - downstream-change-log.yaml
+  - commitSha: "0b087deafee86f77a8f1d96cba2a97ec9c563d37"
+    capturedAt: "2026-08-04T16:06:49Z"
+    summary: "Rename center identity from research-and-development to software-development."
+    paths:
+      - README.md
+      - center.yaml
+      - docs/checkpoint-skill-calibration.md
+      - docs/development-process.md
+      - docs/mission-control-display-metadata-host-spec.md
+      - docs/planning-mode-templates.md
+      - downstream-change-log.yaml
+      - missions/debug-and-fix/plan.mdc
+      - missions/debug-and-fix/skills/debug-and-fix/SKILL.md
+      - missions/plan-and-deliver/docs/coding-session-ship-chain.md
+      - missions/plan-and-deliver/docs/spawn-ship-contracts.md
+      - missions/plan-and-deliver/plan.mdc
+      - missions/plan-and-deliver/scripts/fix-skill-frontmatter.mjs
+      - missions/plan-and-deliver/scripts/plan-ws-completeness.mjs
+      - missions/plan-and-deliver/scripts/post-merge-ship-mechanics.mjs
+      - missions/plan-and-deliver/scripts/resolve-governance-root.mjs
+      - missions/plan-and-deliver/scripts/verify-center-governance-integration.test.mjs
+      - missions/plan-and-deliver/scripts/verify-checkpoint-steps.mjs
+      - missions/plan-and-deliver/scripts/verify-designation.mjs
+      - missions/plan-and-deliver/scripts/verify-lane-warmup-parity.mjs
+      - missions/plan-and-deliver/scripts/verify-no-legacy-wire-tokens.mjs
+      - missions/plan-and-deliver/scripts/verify-no-mc-phased-response-v1.mjs
+      - missions/plan-and-deliver/scripts/verify-opt-in-skill-mcp.mjs
+      - missions/plan-and-deliver/scripts/verify-pr-review-parity.test.mjs
+      - missions/plan-and-deliver/scripts/verify-prd-acceptance-checklist.test.mjs
+      - missions/plan-and-deliver/scripts/verify-rules-mcp-only.mjs
+      - missions/plan-and-deliver/scripts/verify-skill-manifest.mjs
+      - missions/plan-and-deliver/scripts/verify-submodule-ship-attestation.mjs
+      - missions/plan-and-deliver/scripts/verify-warmup-bytes.mjs
+      - missions/plan-and-deliver/skills/README.md
+      - missions/plan-and-deliver/skills/ad-hoc-prd/SKILL.md
+      - missions/plan-and-deliver/skills/author-prd/SKILL.md
+      - missions/plan-and-deliver/skills/brainstorm-research/SKILL.md
+      - missions/plan-and-deliver/skills/capture-release-note/SKILL.md
+      - missions/plan-and-deliver/skills/coding-session/SKILL.md
+      - missions/plan-and-deliver/skills/create-pr/SKILL.md
+      - missions/plan-and-deliver/skills/delivery-phases/SKILL.md
+      - missions/plan-and-deliver/skills/deploy-walk/SKILL.md
+      - missions/plan-and-deliver/skills/hosting-repo-rules/SKILL.md
+      - missions/plan-and-deliver/skills/master-planner/SKILL.md
+      - missions/plan-and-deliver/skills/new-plan/SKILL.md
+      - missions/plan-and-deliver/skills/phase-planner/SKILL.md
+      - missions/plan-and-deliver/skills/plan-reconcile/SKILL.md
+      - missions/plan-and-deliver/skills/pr-breakdown/SKILL.md
+      - missions/plan-and-deliver/skills/pr-plan/SKILL.md
+      - missions/plan-and-deliver/skills/pr-review/SKILL.md
+      - missions/plan-and-deliver/skills/pre-pr-review/SKILL.md
+      - missions/plan-and-deliver/skills/worktree-bootstrap/SKILL.md
+      - missions/quick-fix/plan.mdc
+      - missions/quick-fix/skills/quick-fix-plan/SKILL.md
+      - missions/single-phase/plan.mdc
+      - rules/10_plan-naming-convention.mdc
+      - rules/20_efficient-pr-shipping.mdc
+      - rules/30_planning-target-resolution.mdc
+      - rules/31_dispatch-scope.mdc
+      - rules/40_maintain-rules.mdc
+      - rules/45_skill-authoring-hygiene.mdc
+      - rules/50_mission-control-display-metadata-discipline.mdc
+      - rules/60_github-issue-dispatch-closure.mdc
+      - rules/bootstrap.mdc
+  - commitSha: "995fca350c12b429f1fc98296ce2fa640403dd64"
+    capturedAt: "2026-08-04T16:10:06Z"
+    summary: "Merge pull request #4 from PWC-sedea/improve/rename-to-software-development"
+    paths: []
 history:
   - upstreamSha: "42052857e355f0cbabd63d3f4cb538b05beee4f1"
     syncedAt: "2026-08-04T15:53:31Z"
